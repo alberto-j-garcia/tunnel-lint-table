@@ -1,0 +1,1 @@
+Reads an ESLint usage or SSH tunnel manifest file, skips hash comments, aggregates counts, and outputs a GitHub-ready markdown table.
