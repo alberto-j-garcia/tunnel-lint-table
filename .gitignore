@@ -1,0 +1,7 @@
+# local ignores - alberto-j-garcia
+node_modules/
+dist/
+.DS_Store
+.env.*.local
+Thumbs.db
+build/
